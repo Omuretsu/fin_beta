@@ -1,0 +1,1 @@
+"""Portfolio beta analysis application."""

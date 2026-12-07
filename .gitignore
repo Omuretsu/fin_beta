@@ -1,0 +1,10 @@
+# Locally exported SBI holdings and downloaded market data must never be committed.
+data/holdings/*
+!data/holdings/.gitkeep
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
